@@ -2,7 +2,7 @@
 > [!CAUTION]
 >  Zeal/Pressure Supporters or anyone who still plays the game DNI. I will block you. I still support Ren overall and have very strong opinions about this. If you support Zeal or continue to play pressure despite everything, begone.
 > <br> we use it/he and blu/bloo as catchall prns/names 
-> <br> main is [@lvnlmnt](https://github.com/lvnlmnt), it has more info over there
+> <br> main is [@reveriemori](https://github.com/reveriemori), it has more info over there
 
 ![](https://komarev.com/ghpvc/?username=diispatch&style=flat-square&color=dc143c)
 
