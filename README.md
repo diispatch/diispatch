@@ -1,6 +1,6 @@
 
 > [!CAUTION]
->  Zeal/Pressure Supporters or anyone who still plays the game DNI. I will block you. I still support Ren overall and have very strong opinions about this. If you support Zeal or continue to play pressure despite everything, begone.
+>  Zeal/Pressure dev team Supporters or anyone who still plays the game DNI. I will block you, begone.
 > <br> we use it/he and blu/bloo as catchall prns/names 
 > <br> main is [@reveriemori](https://github.com/reveriemori), it has more info over there
 
